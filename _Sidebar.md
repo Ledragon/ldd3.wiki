@@ -1,4 +1,4 @@
 * Home
 * Charts
-    * [[CategoricalLineChart|CategoricalLineChart]]
+    * [[CategoricalLinearChart|CategoricalLinearChart]]
 * Axes
