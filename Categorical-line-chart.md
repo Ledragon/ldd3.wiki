@@ -1,1 +1,0 @@
-A categorical line chart
