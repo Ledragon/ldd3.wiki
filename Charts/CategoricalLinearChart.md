@@ -1,0 +1,3 @@
+# CategoricalLinearChart
+
+![img](./CategoricalLinearChart.png)
