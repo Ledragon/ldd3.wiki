@@ -4,19 +4,37 @@ A categorical-linear chart.
 ![img](./CategoricalLinearChart.png)
 ### Constructor
 
-Usage: `new CategoricalLinearChart(selector: string, _width: number, _height: number)`
+Usage: 
 
+`new CategoricalLinearChart(selector: string, width: number, height: number)`
+
+Parameters:
 * selector - string: 
-* _width - number: 
-* _height - number: 
+* width - number: 
+* height - number: 
+
+Return type: `CategoricalLinearChart`
+
+
+Usage: 
+
+`new CategoricalLinearChart(selector: d3.BaseType, width: number, height: number)`
+
+Parameters:
+* selector - d3.BaseType: 
+* width - number: 
+* height - number: 
 
 Return type: `CategoricalLinearChart`
 
 
 ### groupBy
 
-Usage: `groupBy(value: )`
+Usage: 
 
+`groupBy(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `CategoricalLinearChart<T>`
@@ -24,8 +42,11 @@ Return type: `CategoricalLinearChart<T>`
 
 ### title
 
-Usage: `title(value: string)`
+Usage: 
 
+`title(value: string)`
+
+Parameters:
 * value - string: 
 
 Return type: `CategoricalLinearChart<T>`
@@ -33,17 +54,23 @@ Return type: `CategoricalLinearChart<T>`
 
 ### update
 
-Usage: `update(data: Array<T>)`
+Usage: 
 
-* data - Array: 
+`update(data: Array<T>)`
+
+Parameters:
+* data - Array<T>: 
 
 Return type: `void`
 
 
 ### x
 
-Usage: `x(value: )`
+Usage: 
 
+`x(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `CategoricalLinearChart<T>`
@@ -51,8 +78,11 @@ Return type: `CategoricalLinearChart<T>`
 
 ### y
 
-Usage: `y(value: )`
+Usage: 
 
+`y(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `CategoricalLinearChart<T>`

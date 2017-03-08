@@ -2,8 +2,11 @@
 ## Class HorizontalBarChart
 ### Constructor
 
-Usage: `new HorizontalBarChart(containerId: string, _width: number, _height: number)`
+Usage: 
 
+`new HorizontalBarChart(containerId: string, _width: number, _height: number)`
+
+Parameters:
 * containerId - string: 
 * _width - number: 
 * _height - number: 
@@ -13,17 +16,35 @@ Return type: `HorizontalBarChart`
 
 ### color
 
-Usage: `color(value: )`
+Usage: 
 
+`color(value: )`
+
+Parameters:
 * value - : 
+
+Return type: `HorizontalBarChart<T>`
+
+
+### format
+
+Usage: 
+
+`format(value: string)`
+
+Parameters:
+* value - string: 
 
 Return type: `HorizontalBarChart<T>`
 
 
 ### padding
 
-Usage: `padding(value: number)`
+Usage: 
 
+`padding(value: number)`
+
+Parameters:
 * value - number: 
 
 Return type: `HorizontalBarChart<T>`
@@ -31,8 +52,11 @@ Return type: `HorizontalBarChart<T>`
 
 ### title
 
-Usage: `title(value: string)`
+Usage: 
 
+`title(value: string)`
+
+Parameters:
 * value - string: 
 
 Return type: `HorizontalBarChart<T>`
@@ -40,17 +64,23 @@ Return type: `HorizontalBarChart<T>`
 
 ### update
 
-Usage: `update(data: Array<T>)`
+Usage: 
 
-* data - Array: 
+`update(data: Array<T>)`
+
+Parameters:
+* data - Array<T>: 
 
 Return type: `void`
 
 
 ### x
 
-Usage: `x(value: )`
+Usage: 
 
+`x(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `HorizontalBarChart<T>`
@@ -58,8 +88,11 @@ Return type: `HorizontalBarChart<T>`
 
 ### y
 
-Usage: `y(value: )`
+Usage: 
 
+`y(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `HorizontalBarChart<T>`

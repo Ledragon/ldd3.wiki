@@ -1,10 +1,13 @@
-# Module "src/BottomLinearAxis"
+# Module "src/axes/BottomLinearAxis"
 ## Class BottomLinearAxis
 ### Constructor
 
-Usage: `new BottomLinearAxis(container: Selection<any, any, any, any>, _width: number, _height: number)`
+Usage: 
 
-* container - Selection: 
+`new BottomLinearAxis(container: Selection<any, any, any, any>, _width: number, _height: number)`
+
+Parameters:
+* container - Selection<any, any, any, any>: 
 * _width - number: 
 * _height - number: 
 
@@ -13,8 +16,11 @@ Return type: `BottomLinearAxis`
 
 ### domain
 
-Usage: `domain(value: )`
+Usage: 
 
+`domain(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `BottomLinearAxis<T>`
@@ -22,8 +28,11 @@ Return type: `BottomLinearAxis<T>`
 
 ### scale
 
-Usage: `scale(value: number)`
+Usage: 
 
+`scale(value: number)`
+
+Parameters:
 * value - number: 
 
 Return type: `number`

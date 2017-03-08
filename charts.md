@@ -1,1 +1,1 @@
-# Module "src/charts/charts"
+# Module "src/Charts"

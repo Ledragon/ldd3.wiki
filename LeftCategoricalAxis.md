@@ -1,10 +1,13 @@
-# Module "src/LeftCategoricalAxis"
+# Module "src/axes/LeftCategoricalAxis"
 ## Class LeftCategoricalAxis
 ### Constructor
 
-Usage: `new LeftCategoricalAxis(container: Selection<SVGElement, T, any, any>, _width: number, _height: number)`
+Usage: 
 
-* container - Selection: 
+`new LeftCategoricalAxis(container: Selection<SVGElement, T, any, any>, _width: number, _height: number)`
+
+Parameters:
+* container - Selection<SVGElement, T, any, any>: 
 * _width - number: 
 * _height - number: 
 
@@ -13,20 +16,27 @@ Return type: `LeftCategoricalAxis`
 
 ### bandWidth
 
-Usage: `bandWidth()`
+Usage: 
+
+`bandWidth()`
 
 Return type: `number`
 
 
 ### domain
 
-Usage: `domain()`
+Usage: 
+
+`domain()`
 
 Return type: `string`
 
 
-Usage: `domain(value: string)`
+Usage: 
 
+`domain(value: string)`
+
+Parameters:
 * value - string: 
 
 Return type: `LeftCategoricalAxis<T>`
@@ -34,20 +44,27 @@ Return type: `LeftCategoricalAxis<T>`
 
 ### group
 
-Usage: `group()`
+Usage: 
+
+`group()`
 
 Return type: `Selection<SVGGElement, any, any, any>`
 
 
 ### padding
 
-Usage: `padding()`
+Usage: 
+
+`padding()`
 
 Return type: `number`
 
 
-Usage: `padding(value: number)`
+Usage: 
 
+`padding(value: number)`
+
+Parameters:
 * value - number: 
 
 Return type: `LeftCategoricalAxis<T>`
@@ -55,8 +72,11 @@ Return type: `LeftCategoricalAxis<T>`
 
 ### scale
 
-Usage: `scale(value: any)`
+Usage: 
 
+`scale(value: any)`
+
+Parameters:
 * value - any: 
 
 Return type: `number`

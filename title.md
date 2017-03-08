@@ -2,9 +2,12 @@
 ## Class title
 ### Constructor
 
-Usage: `new title(container: Selection<any, any, any, any>, width: number, height: number)`
+Usage: 
 
-* container - Selection: 
+`new title(container: Selection<any, any, any, any>, width: number, height: number)`
+
+Parameters:
+* container - Selection<any, any, any, any>: 
 * width - number: 
 * height - number: 
 
@@ -13,8 +16,11 @@ Return type: `title`
 
 ### classed
 
-Usage: `classed(value: string)`
+Usage: 
 
+`classed(value: string)`
+
+Parameters:
 * value - string: 
 
 Return type: `void`
@@ -22,8 +28,11 @@ Return type: `void`
 
 ### text
 
-Usage: `text(value: string)`
+Usage: 
 
+`text(value: string)`
+
+Parameters:
 * value - string: 
 
 Return type: `void`

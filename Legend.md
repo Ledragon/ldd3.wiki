@@ -2,9 +2,12 @@
 ## Class Legend
 ### Constructor
 
-Usage: `new Legend(container: Selection<any, any, any, any>, _width: number, _height: number)`
+Usage: 
 
-* container - Selection: 
+`new Legend(container: Selection<any, any, any, any>, _width: number, _height: number)`
+
+Parameters:
+* container - Selection<any, any, any, any>: 
 * _width - number: 
 * _height - number: 
 
@@ -13,8 +16,11 @@ Return type: `Legend`
 
 ### color
 
-Usage: `color(value: )`
+Usage: 
 
+`color(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `Legend<T>`
@@ -22,8 +28,11 @@ Return type: `Legend<T>`
 
 ### label
 
-Usage: `label(value: )`
+Usage: 
 
+`label(value: )`
+
+Parameters:
 * value - : 
 
 Return type: `Legend<T>`
@@ -31,9 +40,12 @@ Return type: `Legend<T>`
 
 ### update
 
-Usage: `update(data: Array<T>)`
+Usage: 
 
-* data - Array: 
+`update(data: Array<T>)`
+
+Parameters:
+* data - Array<T>: 
 
 Return type: `void`
 
